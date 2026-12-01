@@ -1,0 +1,7 @@
+{
+  "observaciones": [
+    {"id": 1, "ciudad": "Málaga", "temperatura": 24.5, "nubosidad": 15, "lluvia": 0},
+    {"id": 2, "ciudad": "Madrid", "temperatura": 18.2, "nubosidad": 65, "lluvia": 2.4},
+    {"id": 3, "ciudad": "Bilbao", "temperatura": 14.8, "nubosidad": 95, "lluvia": 12.6}
+  ]
+}

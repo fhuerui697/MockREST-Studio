@@ -1,0 +1,7 @@
+.local
+.env
+.dev.vars
+.wrangler
+node_modules
+.git
+*.zip
